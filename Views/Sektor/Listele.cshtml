@@ -1,0 +1,36 @@
+﻿@model List<DatabaseFirstOdev.Models.Sektor>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sektör Listesi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="p-5">
+
+    <div class="container">
+        <h2 class="text-primary mb-4">Veritabanından Gelen Sektörler</h2>
+
+        <table class="table table-bordered table-striped table-hover">
+            <thead class="table-dark">
+                <tr>
+                    <th>ID</th>
+                    <th>Sektör Adı</th>
+                    <th>Açıklama</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.SektorId</td>
+                        <td>@item.SektorAdi</td>
+                        <td>@item.SektorAciklama</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
